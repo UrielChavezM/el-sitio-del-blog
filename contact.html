@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+ 
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contáctanos | Blog Perruno</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+ 
+<body>
+  <nav class="navbar">
+    <div class="contenedor">
+      <a class="logo" href="index.html">Blog Perruno</a>
+      <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="about.html">Acerca de nosotros</a></li>
+        <li><a class="activo" href="contact.html">Contactanos</a></li>
+      </ul>
+    </div>
+  </nav>
+ 
+  <header class="hero">
+    <h1>Contáctanos</h1>
+    <p>¿Tienes dudas sobre el cuidado de tu perro? Escríbenos y te respondemos.</p>
+  </header>
+ 
+  <main>
+    <section class="articulo">
+      <h2>Envíanos un mensaje</h2>
+      <form class="formulario" action="#" method="post">
+        <div>
+          <label for="nombre">Nombre</label>
+          <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required>
+        </div>
+        <div>
+          <label for="email">Correo electrónico</label>
+          <input type="email" id="email" name="email" placeholder="tucorreo@generation-test.com" required>
+        </div>
+        <div>
+          <label for="mensaje">Mensaje</label>
+          <textarea id="mensaje" name="mensaje" rows="5" placeholder="Cuéntanos sobre tu perro" required></textarea>
+        </div>
+        <button type="submit">Enviar mensaje</button>
+      </form>
+    </section>
+  </main>
+ 
+  <footer>
+    <p>Autor: Uriel | Proyecto: The Blog Site</p>
+    <p>Email: <a href="mailto:contacto@generation-test.com">contacto@generation-test.com</a></p>
+  </footer>
+</body>
+ 
+</html>
